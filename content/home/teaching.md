@@ -58,10 +58,11 @@ Comprehensive tutorials from theory to practice — marginal coverage guarantees
 
 ## Interactive Shiny Apps
 
+- **[BioEstatR Desktop App](https://migariane.github.io/BioEstatR_Desktop_App/GUIA_COMPLETA.html)** — Biostatistics without coding on your own computer, with one-click installers for macOS, Windows and Linux
 - [Parametric Survival Distributions](https://watzile.shinyapps.io/miguel_angel_luque_fernandez/)
 - [Colliders in Epidemiology](https://watzile.shinyapps.io/EpiCollider/)
-- [Expected Date of Delivery](https://watzile.shinyapps.io/dateofdelivery__/)
-- [Cancer Comorbidities Network](http://watzilei.com/shiny/CoMCoR/)
+- [Expected Date of Delivery](https://watzile.shinyapps.io/ExpectedDateDelivery/)
+- [Cancer Comorbidities Network](https://watzile.shinyapps.io/CoMCoR/)
 
 ## Stata Packages
 
@@ -72,7 +73,7 @@ Comprehensive tutorials from theory to practice — marginal coverage guarantees
 ## R Packages & Books
 
 - **[Mathematical Statistics with R](https://github.com/migariane/MatematicaEstadisticaMedicinaR)** — An open-access textbook on mathematical statistics with R (Quarto)
-- **[BioEstatR](https://github.com/migariane/BioEstatR)** — R package for classical biostatistics applied to health sciences
+- **[BioEstatR](https://migariane.github.io/BioEstatR/)** — R package for classical biostatistics applied to health sciences, also available as a [desktop app](https://migariane.github.io/BioEstatR_Desktop_App/GUIA_COMPLETA.html)
 - **[Bioestadistica Aplicada](https://migariane.github.io/Bioestadistica/)** — Aplicaciones de bioestadistica para analisis de estudios epidemiologicos (ES)
 
 ## Tools & Guides

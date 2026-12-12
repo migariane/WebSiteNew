@@ -34,7 +34,7 @@ A collider for a certain pair of variables (outcome and exposure) is a third var
 **Objective**  
 To illustrate with an educational purpose the effect of conditioning on a collider based on a realistic non-communicable disease epidemiology example (hypertension and dietary sodium intake). We estimate the effect of 24-hour dietary sodium intake in grams (exposure) on systolic blood pressure (outcome) accounting for the effect of age (confounder). The objective of the illustration is to show the paradoxical effect of 24-hour dietary sodium intake on systolic blood pressure after conditioning on 24-hour excretion of urinary protein (collider).  
 **Link to the web application**  
-http://watzilei.com/shiny/collider/  
+[watzile.shinyapps.io/EpiCollider](https://watzile.shinyapps.io/EpiCollider/)  
 **References**  
 [1] Sander Greenland and Hal Morgenstern. Confounding in health research. Annual Review of Public Health, 22(1):189-212, May 2001.  
 [2] Stephen R Cole, RobertWPlatt, Enrique F Schisterman, Haitao Chu, Daniel Westreich, David Richardson, and Charles Poole. Illustrating bias due to conditioning on a collider. International Journal of Epidemiology, 39(2):417-420, Nov 2009.  

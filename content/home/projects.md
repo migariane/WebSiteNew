@@ -43,6 +43,10 @@ filter_default = 0
   tag = ".elmpce"
 
 [[filter]]
+  name = "BioEstatR"
+  tag = ".bioestatr"
+
+[[filter]]
   name = "Collider"
   tag = ".collider"
 
