@@ -508,7 +508,7 @@
 @misc{fernandez2017ensemble,
   title={Ensemble Learning Targeted Maximum Likelihood for Stata Users},
   author={Fernandez, Miguel Angel Luque},
-  journal={https://github.com/migariane/meltmle},
+  journal={https://github.com/migariane/eltmle},
   year={2017}
 }
 
